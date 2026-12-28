@@ -1,16 +1,33 @@
 {
   "name": "greenfleet-ai",
   "version": "1.0.0",
-  "description": "",
+  "description": "AI-powered Green Fleet Optimization System",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
-},
-  "keywords": [],
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "keywords": [
+    "greenfleet",
+    "fleet-management",
+    "sustainability",
+    "electron"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "devDependencies": {
-    "electron": "^45.8.2"
+  "build": {
+    "appId": "com.greenfleet.ai",
+    "productName": "GreenFleet AI",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
   }
 }

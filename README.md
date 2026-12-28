@@ -4,6 +4,10 @@
 
 GreenFleet AI is a desktop-based fleet management prototype designed to help monitor vessel operations, track fuel consumption, analyse fleet performance and support sustainable fleet optimization.
 
+## Application Preview
+
+![GreenFleet AI Dashboard](screenshots/dashboard.png)
+
 ## Features
 
 - **Dashboard:** Overview of fleet operations and performance.
